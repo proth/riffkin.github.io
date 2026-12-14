@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Create a Listen on Riffkin button or a direct link to your podcast using your public RSS feed.">
+  <title>For podcasters · Riffkin</title>
+  <link rel="icon" href="../assets/riffkin-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../assets/links.css">
+  <script defer src="../assets/links.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header>
+    <a class="brand" href="../"><img src="../assets/riffkin-mark.svg" alt="" width="607" height="775">Riffkin</a>
+  </header>
+  <main id="content">
+    <h1>Share your show on Riffkin</h1>
+    <p class="intro">Paste your RSS feed to get a link and a button for your website.</p>
+    <noscript>Turn on JavaScript to create a link. Your feed stays in your browser.</noscript>
+    <section class="builder" aria-label="Podcast link generator">
+      <label for="feed">Public RSS feed</label>
+      <input id="feed" type="url" autocomplete="off" autocapitalize="off" spellcheck="false"
+             placeholder="https://example.com/feed.xml" aria-describedby="hint">
+      <p class="note" id="hint" aria-live="polite">Anyone with the link can see the feed address. Don’t use private feeds or access tokens.</p>
+      <div class="stage">
+        <img src="../assets/listen-on-riffkin.svg" width="172" height="56" alt="Button preview — Listen on Riffkin">
+      </div>
+      <div class="actions">
+        <button type="button" data-copy="link" disabled>Copy link</button>
+        <button type="button" class="secondary" data-copy="html" disabled>Copy HTML</button>
+      </div>
+      <p role="status" class="note"></p>
+      <details hidden>
+        <summary>View link and HTML</summary>
+        <label for="link">Podcast link</label>
+        <input id="link" readonly>
+        <label for="html">Button HTML</label>
+        <textarea id="html" rows="4" readonly spellcheck="false"></textarea>
+      </details>
+    </section>
+    <section class="downloads" aria-labelledby="icon-heading">
+      <img src="../assets/riffkin-icon.svg" alt="" width="60" height="60">
+      <div>
+        <h2 id="icon-heading">Riffkin icon</h2>
+        <p>Use the icon with your link in a list of listening apps.</p>
+        <a href="../assets/riffkin-icon.svg" download>Download SVG</a>
+        <a href="../assets/riffkin-icon.png" download>Download PNG</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <nav aria-label="Site information">
+      <ul>
+        <li><a href="../support.html">Support</a></li>
+        <li><a href="../privacy.html">Privacy Policy</a></li>
+        <li><a href="../terms.html">Terms</a></li>
+        <li><a href="../privacy.html#legal">Legal Notice</a></li>
+      </ul>
+    </nav>
+  </footer>
+</body>
+</html>

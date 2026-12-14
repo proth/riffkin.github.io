@@ -1,0 +1,76 @@
+body { margin-top: clamp(1.75rem, 5vw, 3.5rem); }
+h1, .intro { text-wrap: balance; }
+label, summary, .button, button { font: 650 1rem/1.4 system-ui, sans-serif; }
+label { display: block; margin-bottom: .45rem; }
+input, textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding: .8rem 1rem;
+  background: white;
+  color: inherit;
+  font: inherit;
+  line-height: 1.4;
+  border: 1px solid #94869b;
+  border-radius: .65rem;
+}
+textarea { resize: vertical; font-family: ui-monospace, monospace; overflow-wrap: anywhere; }
+input[aria-invalid="true"] { border-color: #9c3434; }
+input[aria-invalid="true"] + .note { color: #9c3434; }
+.note { margin: .5rem 0 0; color: #64596a; font-size: .9rem; }
+.note:empty { margin: 0; }
+.builder {
+  margin: 1.75rem 0;
+  padding: clamp(1rem, 4vw, 1.65rem);
+  border: 1px solid #ded7df;
+  border-radius: 1.25rem;
+  background: #fffefa;
+  box-shadow: 0 .4rem 1.4rem #39234108;
+}
+.stage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5%;
+  margin: 1.5rem 0;
+  padding: 2rem 0;
+  background: #eee7f6;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+.stage img { max-width: 90%; height: auto; }
+.stage::before, .stage::after {
+  content: "";
+  flex: 1;
+  height: 5rem;
+  background: url(wave.svg) right center / auto 100% repeat-x;
+}
+.stage::after { transform: scaleX(-1); }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.actions input { flex: 3 1 16rem; }
+button, .button:not([hidden]) {
+  display: inline-block;
+  flex: 1 1 auto;
+  padding: .8rem 1.25rem;
+  border: 1px solid transparent;
+  border-radius: .7rem;
+  background: #633d85;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+.button { margin: .65rem 0; }
+.button:not([hidden]) + .availability { display: none; }
+.secondary { background: transparent; color: #633d85; border-color: currentColor; }
+button:disabled { opacity: .58; cursor: default; }
+.button:hover, button:enabled:hover { background: #492965; color: white; }
+details { margin-top: 1.25rem; }
+details label { margin-top: 1rem; }
+summary { color: #633d85; cursor: pointer; }
+.downloads { display: flex; gap: 1.2rem; align-items: flex-start; }
+.downloads h2 { margin: 0; }
+.downloads p { margin: .2rem 0 .35rem; }
+.downloads a { display: inline-block; margin-right: 1rem; }
+#podcast, #invalid { border-top: 1px solid #ded7df; margin-top: 1.75rem; padding-top: 1.5rem; }
+#podcast h2 { margin-top: 0; }
