@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "R7ZJU2DTBT.me.pierre.Catcher",
+          "R7ZJU2DTBT.me.pierre.Catcher.debug"
+        ],
+        "components": [
+          { "/": "/open/", "?": { "feed": "?*" } }
+        ]
+      }
+    ]
+  }
+}
